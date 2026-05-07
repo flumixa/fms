@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Author email
+    url: mailto:alexander@sharapov.biz
+    about: For licensing questions, partnership inquiries, or anything that doesn't fit a public issue.
